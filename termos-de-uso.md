@@ -1,6 +1,6 @@
 # Termos de Uso do Diário de Treino
 
-**Versão 1.1, de 8 de dezembro de 2026**
+**Versão 1.2, de 8 de dezembro de 2026**
 
 Ao usar o aplicativo Diário de Treino ("app"), você concorda com estes Termos de Uso e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.
 
@@ -60,7 +60,7 @@ Seus registros ficam salvos apenas no seu aparelho, como explica a [Política de
 
 ## 9. Mudanças nestes termos
 
-Estes termos podem ser atualizados junto com o app. Cada versão tem número e data. Quando houver mudança, o app mostra o que mudou e pede um novo aceite antes de continuar.
+Estes termos podem ser atualizados junto com o app. Cada versão tem número e data. Quando houver mudança, o app mostra o que mudou no Perfil. Mudanças importantes pedem um novo aceite antes de continuar.
 
 ## 10. Lei aplicável e contato
 

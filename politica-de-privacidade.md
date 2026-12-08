@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.3, de 8 de dezembro de 2026**
+**Versão 1.4, de 8 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -17,7 +17,7 @@ No seu aparelho ficam:
 - **Treinos:** exercícios, cargas, repetições, séries feitas, dor ou incômodo (0 a 10) e observações.
 - **Corpo:** peso, cintura, braço, coxa e água consumida.
 - **Foto de perfil (opcional):** a imagem que você escolher, reduzida, guardada só no aparelho. Ela não vai para o ranking nem para outras pessoas.
-- **Locais de treino (opcional):** o nome e as coordenadas (latitude e longitude) dos locais que você adicionar, e dos lugares em que você pediu para o app não perguntar de novo.
+- **Locais de treino (opcional):** o nome e as coordenadas (latitude e longitude) dos locais que você adicionar, o número de visitas a cada um e a data da última visita, e os lugares em que você pediu para o app não perguntar de novo.
 - **Ranking:** academia e cidade (opcionais), e os placares de amigos que você adicionou.
 - **Preferências:** aceite destes termos, rascunho do treino do dia e estado do timer.
 
@@ -44,15 +44,16 @@ Só nestes casos, sempre por ação sua:
 O app funciona sem internet. Quando há conexão, ele acessa:
 - **GitHub** (api.github.com e github.com), para conferir se há versão nova e baixar a atualização;
 - **Google Fonts**, para as fontes do texto;
-- **YouTube** (youtube-nocookie.com), só quando você abre um vídeo de exercício.
+- **YouTube** (youtube-nocookie.com), só quando você abre um vídeo de exercício;
+- **OpenStreetMap** (overpass-api.de e nominatim.openstreetmap.org), só quando você toca em "Procurar academias perto" ou busca um local pelo nome. Nesse momento o app envia a sua localização aproximada (arredondada para cerca de 100 metros) ou o nome que você digitou, para receber a lista de academias. O app pede a sua confirmação na primeira vez.
 
-Esses serviços recebem dados técnicos normais de qualquer acesso à internet, como endereço IP e modelo do aparelho, e seguem as próprias políticas de privacidade. O app não envia a eles nenhum dado do seu cadastro ou dos seus treinos.
+Esses serviços recebem dados técnicos normais de qualquer acesso à internet, como endereço IP e modelo do aparelho, e seguem as próprias políticas de privacidade. Fora a busca de academias descrita acima, o app não envia a eles nenhum dado do seu cadastro, dos seus treinos ou da sua localização.
 
 ## 6. Permissões do celular
 
 - **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada.
 - **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto; nessa função o app não lê nem guarda a sua localização. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
-- **Localização para os locais de treino (opcional):** só se você adicionar um local ou ligar "Avisar quando eu estiver em um local novo". O app lê a localização do celular ao abrir, compara com os seus locais **dentro do próprio aparelho** e, se você estiver num lugar novo, pergunta se quer adicioná-lo. Ele não guarda um histórico de onde você esteve e não envia sua localização para ninguém, nem para o desenvolvedor. Você pode desligar o aviso no app ou negar a permissão no Android.
+- **Localização para os locais de treino (opcional):** só se você adicionar um local ou ligar "Avisar quando eu estiver em um local novo". O app lê a localização do celular ao abrir, compara com os seus locais **dentro do próprio aparelho** e, se você estiver num lugar novo, pergunta se quer adicioná-lo. Se você estiver em um dos seus locais, o app soma uma visita a ele (no máximo uma a cada 4 horas). Ele não guarda um histórico de onde você esteve, só o total de visitas e a data da última, e não envia sua localização para ninguém, nem para o desenvolvedor, a não ser na busca de academias pelo OpenStreetMap, quando você pede. Você pode desligar o aviso no app ou negar a permissão no Android.
 - **Fotos e arquivos:** para escolher a foto de perfil e restaurar um backup, só quando você toca na opção.
 - **Arquivos (Download):** para salvar backups e planilhas quando você pede.
 
@@ -79,7 +80,7 @@ Os dados ficam protegidos pelo próprio sistema do celular, que impede outros ap
 
 ## 11. Mudanças nesta política
 
-Esta política pode ser atualizada junto com o app. Cada versão tem número e data. Quando houver mudança, o app mostra o que mudou e pede um novo aceite.
+Esta política pode ser atualizada junto com o app. Cada versão tem número e data. Quando houver mudança, o app mostra o que mudou no Perfil. Se a mudança afetar o uso dos seus dados de forma importante, o app pede um novo aceite; recursos novos e opcionais pedem a sua confirmação na hora de usar.
 
 ## 12. Contato
 

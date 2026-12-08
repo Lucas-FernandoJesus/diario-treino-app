@@ -1,6 +1,6 @@
 # Termos de Uso do Diário de Treino
 
-**Versão 1.0, de 8 de dezembro de 2026**
+**Versão 1.1, de 8 de dezembro de 2026**
 
 Ao usar o aplicativo Diário de Treino ("app"), você concorda com estes Termos de Uso e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.
 
@@ -19,7 +19,7 @@ O app apenas organiza e mostra as informações que **você** registra. Ele é u
 **O app não é um serviço de saúde e não substitui nenhum profissional.**
 - Ele não avalia sua condição física, postura, estrutura corporal, lesões, doenças ou exames.
 - Ele não prescreve treino nem dieta individualizados. As metas são estimativas e podem não servir para você.
-- Os avisos sobre lesões são lembretes gerais. Eles não são diagnóstico nem orientação clínica.
+- O app não pergunta nem sabe se você tem lesões ou condições de saúde. Os avisos que ele mostra são lembretes gerais, iguais para todas as pessoas, e não são diagnóstico nem orientação clínica.
 
 Antes de começar a treinar, e sempre que tiver dor, lesão, doença, gravidez, uso de medicamentos ou qualquer dúvida, procure um médico e um profissional de educação física. Para alimentação, procure um nutricionista. Em caso de lesão, procure também um fisioterapeuta.
 
@@ -27,7 +27,7 @@ Antes de começar a treinar, e sempre que tiver dor, lesão, doença, gravidez, 
 
 Ao usar o app, você declara que:
 - treina por sua conta, risco e responsabilidade;
-- vai buscar avaliação profissional antes de treinar, principalmente se marcou ou tem alguma lesão ou condição de saúde;
+- vai buscar avaliação profissional antes de treinar, principalmente se tem alguma lesão, cirurgia, dor ou condição de saúde;
 - vai respeitar seus limites, usar cargas adequadas e técnica correta, e parar imediatamente se sentir dor, tontura, falta de ar ou qualquer mal-estar;
 - vai seguir a orientação dos profissionais que acompanham você sempre que ela for diferente do que o app mostra;
 - é responsável pela veracidade das informações que registra.

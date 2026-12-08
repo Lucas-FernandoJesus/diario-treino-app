@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.2, de 8 de dezembro de 2026**
+**Versão 1.3, de 8 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -16,6 +16,8 @@ No seu aparelho ficam:
 - **Cadastro:** nome ou apelido, sexo, idade, altura, peso, objetivo e se já treina. O app não pergunta sobre lesões ou doenças.
 - **Treinos:** exercícios, cargas, repetições, séries feitas, dor ou incômodo (0 a 10) e observações.
 - **Corpo:** peso, cintura, braço, coxa e água consumida.
+- **Foto de perfil (opcional):** a imagem que você escolher, reduzida, guardada só no aparelho. Ela não vai para o ranking nem para outras pessoas.
+- **Locais de treino (opcional):** o nome e as coordenadas (latitude e longitude) dos locais que você adicionar, e dos lugares em que você pediu para o app não perguntar de novo.
 - **Ranking:** academia e cidade (opcionais), e os placares de amigos que você adicionou.
 - **Preferências:** aceite destes termos, rascunho do treino do dia e estado do timer.
 
@@ -49,7 +51,9 @@ Esses serviços recebem dados técnicos normais de qualquer acesso à internet, 
 ## 6. Permissões do celular
 
 - **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada.
-- **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** só para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto. O app **não** lê, usa nem guarda sua localização. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
+- **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto; nessa função o app não lê nem guarda a sua localização. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
+- **Localização para os locais de treino (opcional):** só se você adicionar um local ou ligar "Avisar quando eu estiver em um local novo". O app lê a localização do celular ao abrir, compara com os seus locais **dentro do próprio aparelho** e, se você estiver num lugar novo, pergunta se quer adicioná-lo. Ele não guarda um histórico de onde você esteve e não envia sua localização para ninguém, nem para o desenvolvedor. Você pode desligar o aviso no app ou negar a permissão no Android.
+- **Fotos e arquivos:** para escolher a foto de perfil e restaurar um backup, só quando você toca na opção.
 - **Arquivos (Download):** para salvar backups e planilhas quando você pede.
 
 Você pode negar ou retirar essas permissões nas configurações do Android. Só a função ligada a cada uma deixa de funcionar.

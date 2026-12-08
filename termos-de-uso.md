@@ -1,6 +1,6 @@
 # Termos de Uso do Diário de Treino
 
-**Versão 1.2, de 8 de dezembro de 2026**
+**Versão 1.3, de 8 de dezembro de 2026**
 
 Ao usar o aplicativo Diário de Treino ("app"), você concorda com estes Termos de Uso e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.
 
@@ -8,7 +8,7 @@ Ao usar o aplicativo Diário de Treino ("app"), você concorda com estes Termos 
 
 O Diário de Treino é uma ferramenta de **registro e controle** de treinos. Ele oferece:
 - um plano de exercícios genérico, igual para todas as pessoas;
-- campos para anotar cargas, repetições, séries, peso, medidas, água e dor;
+- campos para anotar cargas, repetições, séries, peso, medidas e água;
 - metas estimadas de calorias, proteína, gordura e água, calculadas por fórmulas padrão a partir do que você informa;
 - timer de descanso, gráficos de evolução e um ranking entre amigos.
 

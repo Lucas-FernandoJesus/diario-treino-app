@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.4, de 8 de dezembro de 2026**
+**Versão 1.5, de 8 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -14,7 +14,7 @@ Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, o
 
 No seu aparelho ficam:
 - **Cadastro:** nome ou apelido, sexo, idade, altura, peso, objetivo e se já treina. O app não pergunta sobre lesões ou doenças.
-- **Treinos:** exercícios, cargas, repetições, séries feitas, dor ou incômodo (0 a 10) e observações.
+- **Treinos:** exercícios, cargas, repetições, séries feitas, observações e, nos treinos registrados em versões antigas, dor ou incômodo (0 a 10).
 - **Corpo:** peso, cintura, braço, coxa e água consumida.
 - **Foto de perfil (opcional):** a imagem que você escolher, reduzida, guardada só no aparelho. Ela não vai para o ranking nem para outras pessoas.
 - **Locais de treino (opcional):** o nome e as coordenadas (latitude e longitude) dos locais que você adicionar, o número de visitas a cada um e a data da última visita, e os lugares em que você pediu para o app não perguntar de novo.
@@ -37,6 +37,7 @@ Se o backup automático do Android estiver ligado no seu celular, o próprio sis
 
 Só nestes casos, sempre por ação sua:
 - **Troca de placar no ranking:** vão para o amigo o seu nome, academia, cidade, pontos do mês e totais, número de treinos no mês e a data do placar. **Nenhum dado de saúde** (peso, medidas, dor, cargas) é enviado. A troca acontece por Bluetooth ou Wi-Fi direto entre os celulares, usando o serviço Nearby Connections do Google Play Services, ou pelo app de mensagens que você escolher (WhatsApp, Quick Share etc.).
+- **Placares repassados:** junto com o seu placar vão os placares dos amigos que **você** adicionou (nome, academia, cidade, pontos e número de treinos), até 25, para que eles apareçam em "Adições gerais" no ranking de quem recebe. Só vão os amigos que deixaram ligada a opção "Deixar meus amigos mostrarem meu placar para os amigos deles", e só um nível: quem recebe não repassa esses placares adiante. Você pode desligar essa opção no Ranking a qualquer momento; a partir da próxima troca, seu placar deixa de ser repassado. Quem recebeu um placar repassado pode removê-lo do ranking, e ele não volta por repasse.
 - **Backup e planilhas (CSV):** o app salva o arquivo na pasta Download/DiarioTreino ou envia para o app que você escolher. Esses arquivos contêm **todos** os seus dados, inclusive os de saúde. Guarde-os com cuidado e só envie para quem você confia.
 
 ## 5. Conexões com a internet

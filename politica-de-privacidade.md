@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.1, de 8 de dezembro de 2026**
+**Versão 1.2, de 8 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -13,13 +13,13 @@ Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, o
 ## 1. Quais dados o app guarda
 
 No seu aparelho ficam:
-- **Cadastro:** nome ou apelido, sexo, idade, altura, peso, objetivo, se já treina e lesões ou regiões que precisam de cuidado.
+- **Cadastro:** nome ou apelido, sexo, idade, altura, peso, objetivo e se já treina. O app não pergunta sobre lesões ou doenças.
 - **Treinos:** exercícios, cargas, repetições, séries feitas, dor ou incômodo (0 a 10) e observações.
 - **Corpo:** peso, cintura, braço, coxa e água consumida.
 - **Ranking:** academia e cidade (opcionais), e os placares de amigos que você adicionou.
 - **Preferências:** aceite destes termos, rascunho do treino do dia e estado do timer.
 
-Peso, medidas, dor e lesões são **dados pessoais sensíveis referentes à saúde** (art. 5º, II, da LGPD). O app só os usa para mostrar seus registros, gráficos, metas e avisos.
+Peso, medidas e dor são **dados pessoais sensíveis referentes à saúde** (art. 5º, II, da LGPD). O app só os usa para mostrar seus registros, gráficos, metas e avisos.
 
 ## 2. Base legal
 
@@ -34,7 +34,7 @@ Se o backup automático do Android estiver ligado no seu celular, o próprio sis
 ## 4. Quando algum dado sai do celular
 
 Só nestes casos, sempre por ação sua:
-- **Troca de placar no ranking:** vão para o amigo o seu nome, academia, cidade, pontos do mês e totais, número de treinos no mês e a data do placar. **Nenhum dado de saúde** (peso, medidas, dor, lesões, cargas) é enviado. A troca acontece por Bluetooth ou Wi-Fi direto entre os celulares, usando o serviço Nearby Connections do Google Play Services, ou pelo app de mensagens que você escolher (WhatsApp, Quick Share etc.).
+- **Troca de placar no ranking:** vão para o amigo o seu nome, academia, cidade, pontos do mês e totais, número de treinos no mês e a data do placar. **Nenhum dado de saúde** (peso, medidas, dor, cargas) é enviado. A troca acontece por Bluetooth ou Wi-Fi direto entre os celulares, usando o serviço Nearby Connections do Google Play Services, ou pelo app de mensagens que você escolher (WhatsApp, Quick Share etc.).
 - **Backup e planilhas (CSV):** o app salva o arquivo na pasta Download/DiarioTreino ou envia para o app que você escolher. Esses arquivos contêm **todos** os seus dados, inclusive os de saúde. Guarde-os com cuidado e só envie para quem você confia.
 
 ## 5. Conexões com a internet

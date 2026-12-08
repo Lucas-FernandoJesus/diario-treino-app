@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.0, de 8 de dezembro de 2026**
+**Versão 1.1, de 8 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -49,7 +49,7 @@ Esses serviços recebem dados técnicos normais de qualquer acesso à internet, 
 ## 6. Permissões do celular
 
 - **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada.
-- **Dispositivos por perto, Bluetooth e Wi-Fi:** só para a troca de placar com quem está perto. Em Android 12 ou anterior, o sistema exige a permissão de localização para procurar aparelhos por Bluetooth. O app **não** usa nem guarda sua localização.
+- **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** só para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto. O app **não** lê, usa nem guarda sua localização. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
 - **Arquivos (Download):** para salvar backups e planilhas quando você pede.
 
 Você pode negar ou retirar essas permissões nas configurações do Android. Só a função ligada a cada uma deixa de funcionar.

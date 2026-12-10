@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.8, de 10 de dezembro de 2026**
+**Versão 1.7, de 10 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -47,14 +47,13 @@ O app funciona sem internet. Quando há conexão, ele acessa:
 - **GitHub** (api.github.com e github.com), para conferir se há versão nova e baixar a atualização;
 - **Google Fonts**, para as fontes do texto;
 - **YouTube** (youtube-nocookie.com), só quando você abre um vídeo de exercício;
-- **Formulário de feedback (Google Forms)**, só quando você toca em "Relatar um problema", "Dar uma sugestão" ou "Vídeo errado? Avise". O app abre o formulário no navegador já preenchido com o tipo de relato, a versão do app, o modelo do celular e a versão do Android e, se for o caso, o exercício e o link do vídeo. Nada é enviado até você tocar em Enviar no formulário, e você pode apagar ou mudar qualquer campo antes. As respostas ficam numa planilha do desenvolvedor, no Google, e servem só para corrigir erros e melhorar o app. Não escreva dados de saúde ou de contato na mensagem se não quiser.
 - **OpenStreetMap** (overpass-api.de e nominatim.openstreetmap.org), só quando você toca em "Procurar academias perto" ou busca um local pelo nome. Nesse momento o app envia a sua localização aproximada (arredondada para cerca de 100 metros) ou o nome que você digitou, para receber a lista de academias. O app pede a sua confirmação na primeira vez.
 
 Esses serviços recebem dados técnicos normais de qualquer acesso à internet, como endereço IP e modelo do aparelho, e seguem as próprias políticas de privacidade. Fora a busca de academias descrita acima, o app não envia a eles nenhum dado do seu cadastro, dos seus treinos ou da sua localização.
 
 ## 6. Permissões do celular
 
-- **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada, e para os lembretes de treino e de água que você ligar em Perfil. Os lembretes são agendados no próprio celular, mesmo com o app fechado; a permissão de iniciar junto com o celular serve só para reagendá-los depois de reiniciar.
+- **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada.
 - **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto; nessa função o app não lê nem guarda a sua localização. Elas servem tanto para a troca manual quanto para a atualização automática do ranking. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
 - **Localização para os locais de treino (opcional):** só se você adicionar um local ou ligar "Avisar quando eu estiver em um local novo". O app lê a localização do celular ao abrir, compara com os seus locais **dentro do próprio aparelho** e, se você estiver num lugar novo, pergunta se quer adicioná-lo. Se você estiver em um dos seus locais, o app soma uma visita a ele (no máximo uma a cada 4 horas). Ele não guarda um histórico de onde você esteve, só o total de visitas e a data da última, e não envia sua localização para ninguém, nem para o desenvolvedor, a não ser na busca de academias pelo OpenStreetMap, quando você pede. Você pode desligar o aviso no app ou negar a permissão no Android.
 - **Fotos e arquivos:** para escolher a foto de perfil e restaurar um backup, só quando você toca na opção.

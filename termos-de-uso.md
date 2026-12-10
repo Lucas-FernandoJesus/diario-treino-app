@@ -1,6 +1,6 @@
 # Termos de Uso do Diário de Treino
 
-**Versão 1.3, de 8 de dezembro de 2026**
+**Versão 1.4, de 10 de dezembro de 2026**
 
 Ao usar o aplicativo Diário de Treino ("app"), você concorda com estes Termos de Uso e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.
 
@@ -52,7 +52,7 @@ Os pontos do ranking vêm do próprio app de cada pessoa e são trocados diretam
 
 ## 7. Idade
 
-O app é destinado a maiores de 18 anos. Menores de idade só devem usá-lo com autorização e acompanhamento dos responsáveis e de um profissional de educação física.
+O app é destinado **somente a maiores de 18 anos**, e o cadastro só aceita essa idade. As metas e os planos usam fórmulas para adultos, que não servem para crianças e adolescentes.
 
 ## 8. Seus dados e backups
 

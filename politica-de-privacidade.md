@@ -1,6 +1,6 @@
 # Política de Privacidade do Diário de Treino
 
-**Versão 1.5, de 8 de dezembro de 2026**
+**Versão 1.6, de 10 de dezembro de 2026**
 
 Esta política explica quais dados o aplicativo Diário de Treino ("app") usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -37,6 +37,7 @@ Se o backup automático do Android estiver ligado no seu celular, o próprio sis
 
 Só nestes casos, sempre por ação sua:
 - **Troca de placar no ranking:** vão para o amigo o seu nome, academia, cidade, pontos do mês e totais, número de treinos no mês e a data do placar. **Nenhum dado de saúde** (peso, medidas, dor, cargas) é enviado. A troca acontece por Bluetooth ou Wi-Fi direto entre os celulares, usando o serviço Nearby Connections do Google Play Services, ou pelo app de mensagens que você escolher (WhatsApp, Quick Share etc.).
+- **Atualização automática do ranking:** com a opção "Atualizar sozinho quando um amigo estiver por perto" ligada (ela vem ligada e pode ser desligada no Ranking), enquanto o app está aberto na tela ele procura por Bluetooth os amigos que você já adicionou e troca o placar com eles sem você tocar em nada. Para se reconhecerem, os celulares anunciam uma etiqueta que muda todo dia, calculada a partir do código do seu perfil no app; quem não tem você no ranking não consegue saber de quem ela é. A troca só acontece quando os dois já se adicionaram, e envolve os mesmos dados da troca manual. Quando o app sai da tela, a procura para.
 - **Placares repassados:** junto com o seu placar vão os placares dos amigos que **você** adicionou (nome, academia, cidade, pontos e número de treinos), até 25, para que eles apareçam em "Adições gerais" no ranking de quem recebe. Só vão os amigos que deixaram ligada a opção "Deixar meus amigos mostrarem meu placar para os amigos deles", e só um nível: quem recebe não repassa esses placares adiante. Você pode desligar essa opção no Ranking a qualquer momento; a partir da próxima troca, seu placar deixa de ser repassado. Quem recebeu um placar repassado pode removê-lo do ranking, e ele não volta por repasse.
 - **Backup e planilhas (CSV):** o app salva o arquivo na pasta Download/DiarioTreino ou envia para o app que você escolher. Esses arquivos contêm **todos** os seus dados, inclusive os de saúde. Guarde-os com cuidado e só envie para quem você confia.
 
@@ -53,7 +54,7 @@ Esses serviços recebem dados técnicos normais de qualquer acesso à internet, 
 ## 6. Permissões do celular
 
 - **Notificações e alarmes:** para o timer de descanso avisar o fim do intervalo, mesmo com a tela apagada.
-- **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto; nessa função o app não lê nem guarda a sua localização. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
+- **Dispositivos por perto, Bluetooth, Wi-Fi e localização:** para a troca de placar com quem está perto. O serviço de troca do Android (Nearby Connections) exige a permissão de localização para procurar aparelhos por perto; nessa função o app não lê nem guarda a sua localização. Elas servem tanto para a troca manual quanto para a atualização automática do ranking. Se você negar essas permissões, a troca por Bluetooth não funciona, mas a troca por mensagem continua disponível.
 - **Localização para os locais de treino (opcional):** só se você adicionar um local ou ligar "Avisar quando eu estiver em um local novo". O app lê a localização do celular ao abrir, compara com os seus locais **dentro do próprio aparelho** e, se você estiver num lugar novo, pergunta se quer adicioná-lo. Se você estiver em um dos seus locais, o app soma uma visita a ele (no máximo uma a cada 4 horas). Ele não guarda um histórico de onde você esteve, só o total de visitas e a data da última, e não envia sua localização para ninguém, nem para o desenvolvedor, a não ser na busca de academias pelo OpenStreetMap, quando você pede. Você pode desligar o aviso no app ou negar a permissão no Android.
 - **Fotos e arquivos:** para escolher a foto de perfil e restaurar um backup, só quando você toca na opção.
 - **Arquivos (Download):** para salvar backups e planilhas quando você pede.
